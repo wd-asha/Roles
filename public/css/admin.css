@@ -1,0 +1,112 @@
+.panel {
+    width: 100%;
+}
+
+.panel__caption {
+    margin: 2rem 0 1rem 0;
+}
+
+.panel__caption h4 {
+    font-family: VDS, sans-serif;
+    font-size: 1.66rem;
+    line-height: 1.66rem;
+    text-align: center;
+}
+
+.panel__filters {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel__filter {
+    width: 33.33%;
+    margin-bottom: 1rem;
+    outline: none;
+}
+
+.panel__filter select,
+.panel__filter option,
+.panel__filter input,
+.panel__filter button {
+    font-family: "Roboto Regular", sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+}
+
+.panel table thead {
+    background:#f5f5f5;
+}
+
+.panel table tr th,
+.panel table tr td {
+    font-family: "Roboto Regular", sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    white-space: nowrap;
+}
+
+.panel table td.td__link a {
+    font-size: .9rem;
+    text-decoration: none;
+    color: #0f6674;
+    transition: 5s;
+}
+
+.panel table td.td__link a:hover {
+    color: black;
+}
+
+.panel table tr td span {
+    color: gray;
+    font-size: .9rem;
+}
+
+.pagination .page-link {
+    font-size: .8rem;
+}
+
+.panel .card {
+    width: 23%;
+}
+
+.panel .card:nth-child(1) {
+    background-color: rgba(100, 100, 255, .2);
+}
+.panel .card:nth-child(2) {
+    background-color: rgba(100, 255, 100, .2);
+}
+.panel .card:nth-child(3) {
+    background-color: rgba(255, 100, 100, .2)
+}
+.panel .card:nth-child(4) {
+    background-color: rgba(100, 100, 255, .2)
+}
+
+.chat__form {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.chat__form input,
+.chat__form button {
+    font-size: .9rem;
+}
+
+.chat__box {
+    width: 75%;
+    margin: 0 auto;
+    height: auto;
+    overflow-y: scroll;
+    background-color: rgba(0, 0, 255, .03);
+}
+
+.chat__box strong {
+    font-size: .9rem;
+}
+.chat__box small {
+    font-size: .8rem;
+}
+
