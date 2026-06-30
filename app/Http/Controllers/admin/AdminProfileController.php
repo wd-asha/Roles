@@ -135,12 +135,21 @@ class AdminProfileController extends Controller
             'rejected_at' => now(),
         ]);
 
-        $profile->user->notify(
-            new StatusChangedNotification(
-                'rejected',
-                $request->reason
-            )
-        );
+        try {
+            if ($profile->user?->email) {
+                $profile->user->notify(
+                    new StatusChangedNotification(
+                        'rejected',
+                        $request->reason
+                    )
+                );
+            }
+        } catch (\Throwable $e) {
+            logger()->warning('Не удалось отправить email пользователю', [
+                'report_id' => $profile->id,
+                'error' => $e->getMessage()
+            ]);
+        }
 
         return redirect()
             ->route('admin.profiles.index')
